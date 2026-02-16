@@ -1,0 +1,14 @@
+site_name: Mu Zord Wiki
+site_url: https://wiki.muzord.com
+
+nav:
+  - Home: index.md
+  - Download: download.md
+  - How to Start: how-to-start.md
+  - Events: events.md
+  - Items: items.md
+  - VIP: vip.md
+  - FAQ: faq.md
+
+theme:
+  name: material
